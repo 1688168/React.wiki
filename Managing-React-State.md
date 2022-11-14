@@ -75,3 +75,26 @@
   ![custom hook](https://github.com/1688168/React/blob/main/react-state-managing/data/custom_hook.png "Custom Hook")
   
 ### Ch 4: Routing
+* How to declare routes
+* How to use placeholder
+```javascript
+export default function App() {
+  return (
+    <>
+      <div className="content">
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<h1>Welcome to Carved Rock Fitness</h1>} />
+            <Route path="/:category" element={<Products />} />
+            <Route path="/:category/:id" element={<Detail />} />
+            <Route path="/cart" element={<Cart />} />
+          </Routes>
+        </main>
+      </div>
+      <Footer />
+    </>
+  );
+}
+
+```
