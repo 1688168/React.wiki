@@ -140,3 +140,20 @@ setCount(count+1);
 setCount((count) => count +1);
 
 ```
+* Treat state as immutable. (Value equality VS Reference equality)
+* React depends on immutable state to improve performance
+```javascript
+//obj assign
+Object.assign({}, state, {role:"admin"});
+              ^ create an empty object
+                          ^ then add these properties
+
+// copy via spread
+const newState = {...state, role:"admin"};
+                            ^ valies on the right, override values on the left
+
+const newUsers = [...state.users];
+
+// both obj assign and copy by spread are "Shallow Copies"
+```
+
