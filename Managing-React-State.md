@@ -74,3 +74,4 @@
   ![inline](https://github.com/1688168/React/blob/main/react-state-managing/data/inline.png "inline")
   ![custom hook](https://github.com/1688168/React/blob/main/react-state-managing/data/custom_hook.png "Custom Hook")
   
+### Ch 3:
