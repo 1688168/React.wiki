@@ -106,3 +106,25 @@ import { useParams } from "react-router-dom";
 const { category } = useParams(); //now we extract category from URL
 
 ```
+
+* How to use Navigation?
+```javascript
+import { Link, NavLink } from "react-router-dom";
+...
+        <li>
+            <Link to="/">
+              <img alt="Carved Rock Fitness" src="/images/logo.png" />
+            </Link>
+          </li>
+          <li>
+            <NavLink activeStyle={activeStyle} to="/shoes">
+              Shoes
+            </NavLink>
+          </li>
+          <li>
+            <NavLink activeStyle={activeStyle} to="/cart">
+              Cart
+            </NavLink>
+          </li>
+```
+
