@@ -130,3 +130,13 @@ import { Link, NavLink } from "react-router-dom";
 ```
 * Link VS NavLink: shows the status with Style
 
+### Ch 5: Shared, Derived, and Immutable State
+* Use Function Form to Reference Existing State.
+```javascript
+//avoid since unreliable
+setCount(count+1);
+
+//Prefer this - Use a function to reference existing state
+setCount((count) => count +1);
+
+```
