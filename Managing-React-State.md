@@ -126,5 +126,7 @@ import { Link, NavLink } from "react-router-dom";
               Cart
             </NavLink>
           </li>
+       </li>
 ```
+* Link VS NavLink: shows the status with Style
 
