@@ -98,3 +98,11 @@ export default function App() {
 }
 
 ```
+* How to read category from URL?
+
+```javascript
+import { useParams } from "react-router-dom";
+ ...
+const { category } = useParams(); //now we extract category from URL
+
+```
