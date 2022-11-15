@@ -250,3 +250,17 @@ const STATUS = {
   const errors = getErrors(address);
   const isValid = Object.keys(errors).length === 0; //check if an obj is empty
 ```
+
+* loop over an obj
+```javascript
+ {!isValid && status === STATUS.SUBMITTED && (
+        <div role="alert">
+          <p>Please fix the following errors:</p>
+          <ul>
+            {Object.keys(errors).map((key) => {
+              return <li key={key}>{errors[key]}</li>;
+            })}
+          </ul>
+        </div>
+ )}
+```
