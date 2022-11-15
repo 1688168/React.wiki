@@ -147,6 +147,23 @@ import { Link, NavLink } from "react-router-dom";
  <Route path="/cart" element={<Cart cart={cart} updateQuantity={updateQuantity} />}/>
 </Routes>
 ```
+* update state with existing state
+```javascript
+  function addToCart(id, sku) {
+    setCart((items) => { //items is the current state injected by react
+      const itemInCart = items.find((i) => i.sku === sku);
+      if (itemInCart) {
+        // Return new array with the matching item replaced
+        return items.map((i) =>
+          i.sku === sku ? { ...i, quantity: i.quantity + 1 } : i
+        );
+      } else {
+        // Return new array with the new item appended
+        return [...items, { id, sku, quantity: 1 }];
+      }
+    });
+  }
+```
 * Use Function Form to Reference Existing State.
 ```javascript
 //avoid since unreliable
