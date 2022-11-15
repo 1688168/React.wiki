@@ -234,3 +234,19 @@ export default function Checkout({ cart, emptyCart }) { //in component
   }
 
 ```
+* state Enums
+```javascript
+const STATUS = {
+  IDLE: "IDLE",
+  SUBMITTED: "SUBMITTED",
+  SUBMITTING: "SUBMITTING",
+  COMPLETED: "COMPLETED",
+};
+```
+
+* derived state
+```javascript
+  // Derived state
+  const errors = getErrors(address);
+  const isValid = Object.keys(errors).length === 0; //check if an obj is empty
+```
