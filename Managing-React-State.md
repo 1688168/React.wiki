@@ -191,3 +191,17 @@ const newUsers = [...state.users];
 // both obj assign and copy by spread are "Shallow Copies" => avoid nested objects
 ```
 * local storage
+```javascript
+  const [cart, setCart] = useState(() => { //Default values are evaluated on every render (used only on default), use function -> lazy evaluated
+    try {
+      return JSON.parse(localStorage.getItem("cart")) ?? []; //store state to local storage
+                                                   // ^^ nullish coalescing operator -> if the left-hand side is null or undefined, 
+                                                   // use the value on the right
+    } catch {
+      console.error("The cart could not be parsed into JSON.");
+      return [];
+    }
+  });
+
+  useEffect(() => localStorage.setItem("cart", JSON.stringify(cart)), [cart]);
+```
