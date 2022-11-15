@@ -273,4 +273,12 @@ const STATUS = {
 
 > How to choose Uncontrolled VS Controlled element?
 
-
+> How to compare two array:
+```javascript
+function areEqual(array1, array2) {
+  return (
+    array1.length === array2.length &&
+    array1.every((value, index) => value === array2[index])
+  );
+}
+```
