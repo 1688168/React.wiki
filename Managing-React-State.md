@@ -155,7 +155,7 @@ import { Link, NavLink } from "react-router-dom";
       if (itemInCart) {
         // Return new array with the matching item replaced
         return items.map((i) =>
-          i.sku === sku ? { ...i, quantity: i.quantity + 1 } : i
+          i.sku === sku ? { ...i, quantity: i.quantity + 1 } : i //how to update current state => use the spread/replace syntax
         );
       } else {
         // Return new array with the new item appended
