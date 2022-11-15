@@ -208,3 +208,29 @@ const newUsers = [...state.users];
 ```
 
 ### ch 6: Form Validation
+```javascript
+//declare a state with obj
+// Declaring outside component to avoid recreation on each render
+const emptyAddress = { //this is outside of component "checkout"
+  city: "",
+  country: "",
+};
+
+export default function Checkout({ cart, emptyCart }) { //in component
+  const [address, setAddress] = useState(emptyAddress);
+  ...
+```
+* React garbage collect the event before the call back is fired.  With functional set state, React deletes the event before we can access it.
+```javascript
+  function handleChange(e) {
+    //this is not required on/after React 17
+    e.persist(); // persist the event << this is required when using event in function form of setState
+    setAddress((curAddress) => {
+      return {
+        ...curAddress,
+        [e.target.id]: e.target.value,  //using event in function-setState
+      };
+    });
+  }
+
+```
