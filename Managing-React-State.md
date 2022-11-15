@@ -4,6 +4,7 @@
 ![products](https://github.com/1688168/React/blob/main/react-state-managing/data/products.png "products")
 ![detailed](https://github.com/1688168/React/blob/main/react-state-managing/data/detailed.png "detailed")
 ![cart](https://github.com/1688168/React/blob/main/react-state-managing/data/cart.png "cart")
+![checkout](https://github.com/1688168/React/blob/main/react-state-managing/data/checkout.png "checkout")
 
 ### Ch 3: States and API
 `App.jsx`
@@ -205,3 +206,5 @@ const newUsers = [...state.users];
 
   useEffect(() => localStorage.setItem("cart", JSON.stringify(cart)), [cart]);
 ```
+
+### ch 6: Form Validation
