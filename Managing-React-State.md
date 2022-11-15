@@ -1,3 +1,9 @@
+### ch 0: site map
+![components tree](https://github.com/1688168/React/blob/main/react-state-managing/data/components_tree.png "components tree")
+![Home](https://github.com/1688168/React/blob/main/react-state-managing/data/home.png "Home")
+![products](https://github.com/1688168/React/blob/main/react-state-managing/data/products.png "products")
+![detailed](https://github.com/1688168/React/blob/main/react-state-managing/data/detailed.png "detailed")
+
 ### Ch 3: States and API
 `App.jsx`
 * Error Handling <error boundary>
