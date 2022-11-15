@@ -264,3 +264,13 @@ const STATUS = {
         </div>
  )}
 ```
+
+### ch 7: State via Refs
+* Reference an HTML element
+* Store a value that's stable between renders
+* Can mutate the ref's value directly
+* Don't cause a re-render when they change
+
+> How to choose Uncontrolled VS Controlled element?
+
+
