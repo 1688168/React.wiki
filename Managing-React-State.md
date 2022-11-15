@@ -156,4 +156,4 @@ const newUsers = [...state.users];
 
 // both obj assign and copy by spread are "Shallow Copies" => avoid nested objects
 ```
-
+* local storage
