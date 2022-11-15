@@ -138,6 +138,7 @@ import { Link, NavLink } from "react-router-dom";
 
 ### Ch 5: Shared, Derived, and Immutable State
 * Routing
+> both detail and cart components need to access cart items 
 ```javascript
 <Routes>
  <Route path="/" element={<h1>Welcome to Carved Rock Fitness</h1>} />
