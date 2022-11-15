@@ -137,6 +137,15 @@ import { Link, NavLink } from "react-router-dom";
 * Link VS NavLink: shows the status with Style
 
 ### Ch 5: Shared, Derived, and Immutable State
+* Routing
+```javascript
+<Routes>
+ <Route path="/" element={<h1>Welcome to Carved Rock Fitness</h1>} />
+ <Route path="/:category" element={<Products />} />
+ <Route path="/:category/:id" element={<Detail addToCart={addToCart} />}/>
+ <Route path="/cart" element={<Cart cart={cart} updateQuantity={updateQuantity} />}/>
+</Routes>
+```
 * Use Function Form to Reference Existing State.
 ```javascript
 //avoid since unreliable
