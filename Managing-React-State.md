@@ -282,3 +282,58 @@ function areEqual(array1, array2) {
   );
 }
 ```
+### ch 8: useReducer
+* Reducer: a function that returns new state when passed an action
+* a pure function (defined outside of the component) that accepts state and an action and returns the new state.
+```javascript
+const initialState = {count:0};
+function reducer(state, action){//a pure function
+  switch (action.type){
+    case 'increment':
+      return {count: state.count+1};
+    case 'decrement':
+      return {count: state.count - 1};
+    default:
+      throw new Error();
+  }
+}
+
+function Counter(){
+  const [state, dispatch] = useReducer(reducer, initialState)
+  return(
+   <>Count: {state.count}<>
+   <button onClick={()=>dispatch({type: 'decrement'})}>-</button>
+  );
+}
+
+```
+
+```javascript
+export default function cartReducer(cart, action) {
+  switch (action.type) {
+    case "empty":
+      return []; //whatever returned from reducer is the new state
+    case "updateQuantity": {
+      const { quantity, sku } = action;
+      return quantity === 0
+        ? cart.filter((i) => i.sku !== sku)
+        : cart.map((i) => (i.sku === sku ? { ...i, quantity } : i));
+    }
+    case "add":
+      const { id, sku } = action;
+      const itemInCart = cart.find((i) => i.sku === sku);
+      if (itemInCart) {
+        // Return new array with the matching item replaced
+        return cart.map((i) =>
+          i.sku === sku ? { ...i, quantity: i.quantity + 1 } : i
+        );
+      } else {
+        // Return new array with the new item appended
+        return [...cart, { id, sku, quantity: 1 }];
+      }
+    default: //invalid action type
+      throw new Error("Unhandled action " + action.type);
+  }
+}
+
+```
