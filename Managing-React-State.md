@@ -357,3 +357,22 @@ export function useCart() {
   return context;
 }
 ```
+
+### ch 10: Class Components
+> * how to consume hook in class component?
+1. convert class to a function
+2. Pass hook data/function down from parent via props
+3. wrap the hook
+
+* declaring state in class component
+```javascript
+export default class Checkout extends React.Component {
+  state = { //using class field
+    address: emptyAddress,
+    status: STATUS.IDLE,
+    saveError: null,
+    touched: {},
+  };
+...
+
+```
