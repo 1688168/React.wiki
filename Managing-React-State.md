@@ -375,4 +375,5 @@ export default class Checkout extends React.Component {
   };
 ...
 
-```
+* The "this" keyword's context is bound to the call site
+* Arrow functions inherit the "this" context of the enclosing scope
