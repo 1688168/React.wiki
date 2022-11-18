@@ -32,3 +32,4 @@ const InputElement = () => {
 
 export default InputElement;
 ```
+* useEffect(func, []) //take a function (componentDidMount, componentUpdate).  func returns a function (componentUnmount).
