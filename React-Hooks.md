@@ -1,6 +1,6 @@
 ### Sitemap:
 ![main](https://github.com/1688168/React/blob/main/react_rcs/hooks_main.png "main")
-![speakers](https://github.com/1688168/React/blob/main/react_rcs/hooks_speaker.png "speakers")
+![speakers](https://github.com/1688168/React/blob/main/react_rcs/hooks_speakers.png "speakers")
 
 ### Resources
 * https://github.com/pkellner/pluralsight-course-using-react-hooks
