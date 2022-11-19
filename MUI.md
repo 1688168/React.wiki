@@ -6,4 +6,4 @@ https://github.com/zreecespieces/material-ui-course-nextjs
 * Google Page Speed Insights.  
 > https://pagespeed.web.dev/  
 > https://tinyjpg.com/ //to shrink pics  
-> https://jakearchibald.github.io/svgomg/ //to convert to SVG  
+> https://jakearchibald.github.io/svgomg/ //to optimize SVG  
