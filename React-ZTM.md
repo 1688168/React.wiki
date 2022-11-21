@@ -49,3 +49,45 @@ class App extends Component{
  );
 ...
 ```
+* promise
+```javascript
+const myPromise = new Promise(resolve, reject)={
+  if(false){
+    setTimeout(()={
+      resolve('I have succeeded'); //call resolve after 1 sec
+    }, 1000);
+  }else{
+    reject('I have failed')
+  }
+}
+
+myPromise.then(value => console.log(value) + '!!!!!');
+         .then(newValue => console.log(newValue))
+         .catch(rejectValue=>console.log(rejectValue));
+```
+* async/await
+const myAsyncFunction = async () => {
+
+ try{
+
+    const userResponse = await fetch('https://jsonplaceholder.typicode.com/users')
+    //...  wait until above complete
+    const users = await usersResponse.json();
+    const firstUser = users[0];
+    console.log(firstUser);
+    const secondUser = users[1];
+    console.log(secondUser);
+  
+    const postsResponse = await fetch(
+     'https://jsonplaceholder.typicode.com/posts?userId=' + secondUser.id
+    );
+    const posts = await postsResponse.json();
+    console.log(posts);
+ catch(err){
+    console.log(err);
+ }
+
+}
+```javascript
+
+```
