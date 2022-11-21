@@ -66,6 +66,7 @@ myPromise.then(value => console.log(value) + '!!!!!');
          .catch(rejectValue=>console.log(rejectValue));
 ```
 * async/await
+```javascript
 const myAsyncFunction = async () => {
 
  try{
@@ -88,6 +89,6 @@ const myAsyncFunction = async () => {
  }
 
 }
-```javascript
+
 
 ```
