@@ -92,3 +92,6 @@ const myAsyncFunction = async () => {
 
 
 ```
+
+### Routing:
+* outlet: the location to render nested route.
