@@ -95,3 +95,17 @@ const myAsyncFunction = async () => {
 
 ### Routing:
 * outlet: the location to render nested route.
+
+```javascript
+const App = () => {
+  return (
+    <Routes>
+      <Route path='/' element={<Navigation />}>
+        <Route index element={<Home />} />       //index as the default page to display when going to "/"
+        <Route path='shop' element={<Shop />} /> //siblings tabs to be displayed in "outlet"
+        <Route path='sign-in' element={<SignIn />} />
+      </Route>
+    </Routes>
+  );
+};
+```
